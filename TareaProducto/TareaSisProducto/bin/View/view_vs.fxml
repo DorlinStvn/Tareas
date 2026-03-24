@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="525.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <VBox layoutX="34.0" layoutY="40.0" prefHeight="200.0" prefWidth="100.0">
+         <children>
+            <Label text="Nombre:">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+            <Label prefHeight="43.0" prefWidth="47.0" text="Tipo:">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+            <Label text="Edad:">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+         </children>
+      </VBox>
+      <TextField fx:id="txtNombre" layoutX="103.0" layoutY="40.0" />
+      <TextField fx:id="txtMascota" layoutX="103.0" layoutY="71.0" />
+      <TextField fx:id="txtEdad" layoutX="103.0" layoutY="103.0" />
+      <TableView fx:id="tblMascotas" layoutX="15.0" layoutY="160.0" prefHeight="200.0" prefWidth="495.0">
+        <columns>
+          <TableColumn fx:id="columNombre" prefWidth="171.20000648498535" text="Nombre" />
+          <TableColumn fx:id="columMascota" prefWidth="160.79998779296875" text="Tipo" />
+            <TableColumn fx:id="ColumEdad" prefWidth="162.39996337890625" text="Edad" />
+        </columns>
+      </TableView>
+      <Label layoutX="187.0" layoutY="1.0" text="Registro de Mascotas">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Button fx:id="btnRegistrar" layoutX="263.0" layoutY="103.0" mnemonicParsing="false" onAction="#RegistarMascota" text="Registrar" />
+   </children>
+</Pane>
